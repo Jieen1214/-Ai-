@@ -1,0 +1,31 @@
+id,name,name_en,category,address,district,lat,lng,halal_level,vegetarian_friendly,prayer_friendly
+m001,台北清真寺,Taipei Grand Mosque,mosque,台北市大安區新生南路二段62號,大安區,25.0335,121.5346,certified,no,yes
+m002,台北文化清真寺,Taipei Cultural Mosque,mosque,台北市中和區興南路二段205巷65號,中和區,24.9963,121.5012,certified,no,yes
+r001,清真中國牛肉麵食館,Halal Chinese Beef Noodle,restaurant,台北市大安區延吉街137巷7弄1號,大安區,25.0438,121.5536,certified,no,no
+r002,藏紅花印度餐廳,Saffron Indian Restaurant,restaurant,台北市信義區松壽路18號,信義區,25.0356,121.5670,halal-friendly,lacto-ovo,no
+r003,Out of India,Out of India,restaurant,台北市中山區中山北路一段105巷10號,中山區,25.0533,121.5223,halal-friendly,lacto-ovo,no
+r004,Mayur Indian Kitchen 大安店,Mayur Indian Kitchen,restaurant,台北市大安區四維路6巷12號,大安區,25.0364,121.5489,halal-friendly,lacto-ovo,no
+r005,清真館土耳其餐廳,Turkish Halal,restaurant,台北市大同區延平北路二段247號,大同區,25.0589,121.5101,certified,no,no
+r006,泰廚師印尼餐廳,Indonesian Chef,restaurant,台北市信義區基隆路一段147巷5號,信義區,25.0425,121.5631,halal-friendly,partial,no
+r007,東稻屋蔬食 (素食),DongDao Vegetarian,restaurant,台北市大安區忠孝東路四段181巷3號,大安區,25.0413,121.5523,n_a,buddhist,no
+r008,蔬食的家,Veggie Home,restaurant,台北市文山區木柵路三段100號,文山區,24.9889,121.5728,n_a,vegan,no
+r009,陽明春天蔬食,Yang Ming Spring,restaurant,台北市中山區建國北路一段96號,中山區,25.0512,121.5388,n_a,vegan,no
+r010,香積廚 (Veggie),Xiang Ji Kitchen,restaurant,台北市大安區信義路四段178號,大安區,25.0338,121.5527,n_a,vegan,no
+r011,土耳其皇宮,Turkish Palace,restaurant,台北市大安區忠孝東路四段85號,大安區,25.0410,121.5485,halal-friendly,partial,no
+r012,沙烏地阿拉伯餐廳,Saudi Arabia Restaurant,restaurant,台北市信義區松仁路58號,信義區,25.0312,121.5685,halal-friendly,no,no
+r013,清真新疆館,Xinjiang Halal,restaurant,台北市萬華區漢中街32號,萬華區,25.0445,121.5076,certified,no,no
+n001,饒河街觀光夜市 (有清真攤),Raohe Night Market,night_market,台北市松山區饒河街,松山區,25.0512,121.5773,partial,partial,no
+n002,寧夏夜市 (素食友善),Ningxia Night Market,night_market,台北市大同區寧夏路,大同區,25.0567,121.5152,n_a,partial,no
+n003,士林夜市,Shilin Night Market,night_market,台北市士林區基河路101號,士林區,25.0884,121.5246,n_a,partial,no
+h001,寒舍艾美酒店 (清真客房),Le Méridien Taipei,hotel,台北市信義區松仁路38號,信義區,25.0327,121.5675,halal-friendly,lacto-ovo,yes
+h002,君悅酒店,Grand Hyatt Taipei,hotel,台北市信義區松壽路2號,信義區,25.0356,121.5662,halal-friendly,lacto-ovo,yes
+h003,圓山大飯店,Grand Hotel,hotel,台北市中山區中山北路四段1號,中山區,25.0788,121.5260,partial,partial,no
+p001,台北101 祈禱室,Taipei 101 Prayer Room,prayer_room,台北市信義區市府路45號,信義區,25.0337,121.5645,n_a,no,yes
+p002,桃園機場第二航廈祈禱室,Taoyuan Airport T2 Prayer Room,prayer_room,桃園市大園區航站南路9號,大園區,25.0797,121.2342,n_a,no,yes
+p003,台北車站祈禱室,Taipei Main Station Prayer Room,prayer_room,台北市中正區北平西路3號,中正區,25.0478,121.5170,n_a,no,yes
+l001,中正紀念堂,CKS Memorial Hall,landmark,台北市中正區中山南路21號,中正區,25.0347,121.5217,n_a,no,no
+l002,龍山寺,Lungshan Temple,landmark,台北市萬華區廣州街211號,萬華區,25.0371,121.4998,n_a,no,no
+l003,故宮博物院,National Palace Museum,landmark,台北市士林區至善路二段221號,士林區,25.1023,121.5485,n_a,no,no
+r014,綠苑蔬食,Green Garden Veg,restaurant,台北市信義區忠孝東路五段68號,信義區,25.0413,121.5664,n_a,vegan,no
+r015,棗子樹素食,Zaozishu Vegetarian,restaurant,台北市大安區仁愛路四段345巷15號,大安區,25.0392,121.5523,n_a,buddhist,no
+r016,Plants 純素食,Plants Vegan,restaurant,台北市信義區莊敬路217巷4弄5號,信義區,25.0312,121.5644,n_a,vegan,no

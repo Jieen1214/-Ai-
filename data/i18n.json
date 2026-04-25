@@ -1,0 +1,113 @@
+{
+  "zh-TW": {
+    "app_title": "台北 AI 守護者",
+    "app_subtitle": "從安心住宿到在地探索，跨文化旅遊安全 AI",
+    "sidebar_profile": "👤 旅人資料",
+    "language_label": "介面語言",
+    "nationality_label": "國籍",
+    "religion_label": "宗教 / 飲食",
+    "religion_options": {
+      "none": "無 / 不限",
+      "muslim": "🕌 穆斯林（清真）",
+      "buddhist_veg": "🌱 佛教素食",
+      "vegan": "🥬 純素",
+      "hindu": "🪔 印度教",
+      "kosher": "🕎 猶太教 (Kosher)"
+    },
+    "duration_label": "停留時間（小時）",
+    "interests_label": "興趣",
+    "sos_button": "🚨 緊急 SOS",
+    "scenario_input": "情境描述（自由輸入）",
+    "scenario_placeholder": "例：我是越南籍背包客，剛到台北，租了一間 Airbnb 但越看越不對勁⋯",
+    "verify_section": "🏨 旅宿驗證",
+    "verify_input_placeholder": "輸入地址、URL 或 listing ID",
+    "verify_button": "驗證",
+    "trust_score_label": "信任分數",
+    "trust_breakdown_label": "評分依據",
+    "nearby_alternatives": "附近合法替代",
+    "chat_section": "💬 與 AI 對談",
+    "chat_placeholder": "問我任何台北旅遊問題⋯",
+    "tools_log": "🛠️ 工具呼叫紀錄",
+    "benefits_title": "✨ 預期效益",
+    "benefits": [
+      "降低違法旅宿受害率",
+      "提升跨文化旅遊體驗",
+      "強化緊急應變能力",
+      "推廣台北永續觀光"
+    ]
+  },
+  "en": {
+    "app_title": "Taipei AI Guardian",
+    "app_subtitle": "From safe lodging to local exploration — your cross-cultural travel safety AI",
+    "sidebar_profile": "👤 Traveler Profile",
+    "language_label": "Interface language",
+    "nationality_label": "Nationality",
+    "religion_label": "Religion / Diet",
+    "religion_options": {
+      "none": "None / No restriction",
+      "muslim": "🕌 Muslim (Halal)",
+      "buddhist_veg": "🌱 Buddhist Vegetarian",
+      "vegan": "🥬 Vegan",
+      "hindu": "🪔 Hindu",
+      "kosher": "🕎 Jewish (Kosher)"
+    },
+    "duration_label": "Duration (hours)",
+    "interests_label": "Interests",
+    "sos_button": "🚨 Emergency SOS",
+    "scenario_input": "Describe your scenario (free text)",
+    "scenario_placeholder": "e.g. I'm a Vietnamese backpacker, just arrived in Taipei, booked an Airbnb but something feels off...",
+    "verify_section": "🏨 Lodging Verification",
+    "verify_input_placeholder": "Enter address, URL, or listing ID",
+    "verify_button": "Verify",
+    "trust_score_label": "Trust Score",
+    "trust_breakdown_label": "Score Breakdown",
+    "nearby_alternatives": "Nearby Legal Alternatives",
+    "chat_section": "💬 Chat with AI",
+    "chat_placeholder": "Ask anything about Taipei travel...",
+    "tools_log": "🛠️ Tool Calls Log",
+    "benefits_title": "✨ Expected Benefits",
+    "benefits": [
+      "Reduce illegal-lodging victimization",
+      "Enhance cross-cultural travel experience",
+      "Strengthen emergency response capability",
+      "Promote sustainable Taipei tourism"
+    ]
+  },
+  "vi": {
+    "app_title": "Hộ vệ AI Đài Bắc",
+    "app_subtitle": "Từ chỗ ở an toàn đến khám phá địa phương — AI an toàn du lịch xuyên văn hóa",
+    "sidebar_profile": "👤 Hồ sơ du khách",
+    "language_label": "Ngôn ngữ giao diện",
+    "nationality_label": "Quốc tịch",
+    "religion_label": "Tôn giáo / Chế độ ăn",
+    "religion_options": {
+      "none": "Không / Không hạn chế",
+      "muslim": "🕌 Hồi giáo (Halal)",
+      "buddhist_veg": "🌱 Phật giáo chay",
+      "vegan": "🥬 Thuần chay",
+      "hindu": "🪔 Hindu giáo",
+      "kosher": "🕎 Do Thái (Kosher)"
+    },
+    "duration_label": "Thời gian (giờ)",
+    "interests_label": "Sở thích",
+    "sos_button": "🚨 SOS khẩn cấp",
+    "scenario_input": "Mô tả tình huống của bạn (văn bản tự do)",
+    "scenario_placeholder": "Ví dụ: Tôi là khách du lịch ba lô Việt Nam, vừa đến Đài Bắc, đặt một Airbnb nhưng cảm thấy có gì đó không ổn...",
+    "verify_section": "🏨 Xác minh chỗ ở",
+    "verify_input_placeholder": "Nhập địa chỉ, URL hoặc ID listing",
+    "verify_button": "Xác minh",
+    "trust_score_label": "Điểm tin cậy",
+    "trust_breakdown_label": "Cơ sở chấm điểm",
+    "nearby_alternatives": "Lựa chọn hợp pháp gần đó",
+    "chat_section": "💬 Trò chuyện với AI",
+    "chat_placeholder": "Hỏi bất cứ điều gì về du lịch Đài Bắc...",
+    "tools_log": "🛠️ Nhật ký gọi công cụ",
+    "benefits_title": "✨ Lợi ích dự kiến",
+    "benefits": [
+      "Giảm tỷ lệ nạn nhân của chỗ ở bất hợp pháp",
+      "Nâng cao trải nghiệm du lịch xuyên văn hóa",
+      "Tăng cường khả năng ứng phó khẩn cấp",
+      "Quảng bá du lịch bền vững Đài Bắc"
+    ]
+  }
+}
